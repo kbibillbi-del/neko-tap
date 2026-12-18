@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Neko Tap</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Telegram Mini App SDK -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div id="app">
+    <!-- Верхняя панель: ресурсы -->
+    <header class="hud">
+      <div class="hud-item">
+        <span class="hud-label">Рыбки</span>
+        <span class="hud-value" id="fishCount">0</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">В секунду</span>
+        <span class="hud-value" id="fishPerSec">0</span>
+      </div>
+    </header>
+
+    <!-- Основная зона клика -->
+    <main class="tap-area">
+      <button id="tapButton" class="tap-button" aria-label="Tap the cat">
+        <span class="cat-emoji">🐱</span>
+        <span class="tap-hint">Тапни!</span>
+      </button>
+      <!-- Всплывающие числа -->
+      <div id="floatLayer" class="float-layer"></div>
+    </main>
+
+    <!-- Панель улучшений -->
+    <section class="upgrades">
+      <h2 class="upgrades-title">Улучшения</h2>
+      <div id="upgradeList" class="upgrade-list"></div>
+    </section>
+
+    <!-- Нижняя панель: сброс -->
+    <footer class="footer">
+      <button id="resetButton" class="reset-btn">Сбросить прогресс</button>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
